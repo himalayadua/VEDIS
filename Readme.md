@@ -50,6 +50,8 @@ The left side used to live as static markdown; the right side is what you drag, 
 
 - **Frontend (Netlify)**: `https://vedis.netlify.app`
 
+![Vedis](images/Vedis-demo2.gif)
+
 ---
 
 ### Core Experience
@@ -149,3 +151,7 @@ The left side used to live as static markdown; the right side is what you drag, 
     - `POST /api/canvas-explain` – forwards canvas state to NVIDIA‑powered LLM for
       streamed explanations.
 
+
+---
+
+Music by <a href="https://pixabay.com/users/the_mountain-3616498/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=487009">Dmitrii Kolesnikov</a> from <a href="https://pixabay.com/music//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=487009">Pixabay</a>
