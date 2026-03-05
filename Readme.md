@@ -66,12 +66,10 @@ The left side used to live as static markdown; the right side is what you drag, 
 
 - **Progress & XP**
   - Each completed level awards XP (e.g., 100 XP per level).
-  - Progress is stored per level, per user, in PostgreSQL.
   - XP and progress drive the leaderboard and profile stats.
 
 - **Leaderboard / Profile**
   - Shows total XP, levels completed, tracks completed.
-  - Combines real users with lightweight “bot” entries so the board never feels empty.
   - Includes filters for Global, Domain, and Track leaderboards.
 
 ---
