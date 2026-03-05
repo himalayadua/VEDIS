@@ -102,6 +102,46 @@ The left side used to live as static markdown; the right side is what you drag, 
 
 ---
 
+## AI System Architecture Lab — Full Curriculum
+### Track Overview & Dependency Map
+
+```
+Track 1: Foundations           ──────────┐
+Track 2: Prompt Engineering    ──┐       │
+Track 3: RAG Systems           ◄─┤       │
+Track 4: Agent Systems         ◄─┼───────┤
+Track 5: Multi-Agent Systems   ◄─┘       │
+Track 6: Protocols (MCP/A2A)   ◄─────────┤
+Track 7: Fine-Tuning & Alignment         │
+Track 8: Evaluation & Testing  ◄─────────┤
+Track 9: Guardrails & Safety   ◄─────────┤
+Track 10: Infrastructure & Ops ◄─────────┘
+Track 11: Specialization Patterns
+Track 12: Capstone Projects
+```
+
+## # System Design Lab — Full Curriculum
+### Track Overview & Dependency Map
+
+```
+Track 1:  Foundations & Building Blocks       ──────────┐
+Track 2:  Networking & Communication          ──┐       │
+Track 3:  Storage & Data Models               ◄─┤       │
+Track 4:  Caching & CDN                       ◄─┤       │
+Track 5:  Databases & Data Stores             ◄─┼───────┤
+Track 6:  Distributed Systems Core            ◄─┘       │
+Track 7:  Message Queues & Streaming                    │
+Track 8:  Microservices Architecture          ◄─────────┤
+Track 9:  Security & Authentication                     │
+Track 10: Observability & Reliability         ◄─────────┤
+Track 11: Cloud Infrastructure & DevOps                 │
+Track 12: Data Processing & Pipelines         ◄─────────┘
+Track 13: Real-World System Designs (Intermediate)
+Track 14: Real-World System Designs (Advanced)
+```
+
+---
+
 ### What This Repo Contains
 
 - **`vedis-fe/` – Frontend**
